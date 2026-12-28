@@ -34,54 +34,6 @@ const PERFIL = {
 
 const PROYECTOS = [
   {
-    num: "001", titulo: "Microradicación", lugar: "Ejercicio teórico, Operación Sitio",
-    tipo: "Vivienda", curso: "Taller 6", programas: "", equipo: "En conjunto con Alfonso Zelaya y Ernesto Grandón",
-    texto: "Vivienda social diseñada desde la microradicación: densificar los lotes de la Operación Sitio para que familias que hoy viven hacinadas, y que suelen mantener una relación de parentesco, puedan habitarlos en viviendas propias. Es un ejercicio teórico, sin un emplazamiento específico, que explora posibles tipologías a partir de dos alternativas: un edificio medianero y un edificio esquina.",
-    mas: `En ambos casos, un departamento ocupa la primera planta y dos dúplex se desarrollan en los niveles superiores. Los baños se agrupan en vertical para unificar las zonas húmedas, y el volumen se retranquea para dar acceso a los dúplex desde el segundo piso.
-
-El edificio medianero lleva la cabida al extremo: dos viviendas de 73 m² y una de 90 m², con nueve habitaciones para quince habitantes. El espacio comunitario se fragmenta en superficies acotadas, cada una con un uso propio, para fomentar su cuidado.
-
-El edificio esquina abre un local comercial hacia la calle y traslada al tercer piso la habitación que ese local reemplaza. Suma además un quincho, vegetación y una lavandería con ventilación cruzada en el segundo piso.`,
-    imagenes: [
-      { src: "img/001/render.jpg", grande: "img/001/grande/render.jpg", formato: [100, 49], seccion: "Visuales", pie: "Acceso a los dúplex y patio común" },
-      { src: "img/001/medianero-axo.jpg", grande: "img/001/grande/medianero-axo.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Axonométrica, edificio medianero" },
-      { src: "img/001/medianero-estrategia.jpg", grande: "img/001/grande/medianero-estrategia.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Estrategia de microradicación" },
-      { src: "img/001/medianero-planta-1.jpg", grande: "img/001/grande/medianero-planta-1.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Planta primer nivel, edificio medianero" },
-      { src: "img/001/medianero-planta-2.jpg", grande: "img/001/grande/medianero-planta-2.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Planta segundo nivel, edificio medianero" },
-      { src: "img/001/medianero-planta-3.jpg", grande: "img/001/grande/medianero-planta-3.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Planta tercer nivel, edificio medianero" },
-      { src: "img/001/medianero-corte.jpg", grande: "img/001/grande/medianero-corte.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Corte, edificio medianero" },
-      { src: "img/001/esquina-axo.jpg", grande: "img/001/grande/esquina-axo.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Axonométrica, edificio esquina" },
-      { src: "img/001/esquina-estrategia.jpg", grande: "img/001/grande/esquina-estrategia.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Estrategias de diseño, edificio esquina" },
-      { src: "img/001/esquina-planta-1.jpg", grande: "img/001/grande/esquina-planta-1.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Planta primer nivel, edificio esquina" },
-      { src: "img/001/esquina-planta-2.jpg", grande: "img/001/grande/esquina-planta-2.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Planta segundo nivel, edificio esquina" },
-      { src: "img/001/esquina-planta-3.jpg", grande: "img/001/grande/esquina-planta-3.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Planta tercer nivel, edificio esquina" },
-      { src: "img/001/esquina-corte.jpg", grande: "img/001/grande/esquina-corte.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Corte, edificio esquina" }
-    ]
-  },
-  {
-    num: "002", titulo: "Biorrefinería", lugar: "Puerto Williams, Isla Navarino",
-    tipo: "Industria", curso: "Taller 7", programas: "", equipo: "En conjunto con Ernesto Grandón y Livia Raspa",
-    texto: "En Puerto Williams el acceso a la electricidad es escaso por la lejanía con el continente, y el gas llega en galones que se entregan según la necesidad. El proyecto aborda la innovación industrial desde este caso: una plataforma marina que cultiva huiro, alga propia de los bosques submarinos del sur de Chile, para producir biogás. Se plantea como un modelo replicable, capaz de dotar de gas y electricidad a las localidades insulares del extremo sur del país.",
-    mas: `La plataforma se organiza en torno a una torre central que contiene la circulación vertical y sostiene una grúa. Seis módulos triangulares de estereoestructura forman el piso habitable, un hexágono de 60 metros por lado, bajo una cubierta de tres hexágonos de malla espacial.
-
-Alrededor, brazos de marcos hexagonales sostienen las redes donde se fijan y crecen las algas.
-
-Bajo el agua, la estructura se basa en el sistema de flotadores TLP: cilindros estancos dan la flotabilidad y mantienen tensados los tendones, anclados con pilotes al fondo marino.`,
-    imagenes: [
-      { src: "img/002/plataforma-mar.jpg", grande: "img/002/grande/plataforma-mar.jpg", formato: [2, 1], seccion: "Visuales", pie: "Muelle de carga bajo la plataforma" },
-      { src: "img/002/vista-frontal.jpg", grande: "img/002/grande/vista-frontal.jpg", formato: [1, 1], seccion: "Visuales", pie: "Vista frontal desde el mar" },
-      { src: "img/002/patio-de-carga.jpg", grande: "img/002/grande/patio-de-carga.jpg", formato: [1, 1], seccion: "Visuales", pie: "Patio de carga y grúa" },
-      { src: "img/002/exterior-vidriado.jpg", grande: "img/002/grande/exterior-vidriado.jpg", formato: [2, 1], seccion: "Visuales", pie: "Fachada vidriada" },
-      { src: "img/002/interior-industrial.jpg", grande: "img/002/grande/interior-industrial.jpg", formato: [1, 1], seccion: "Visuales", pie: "Interior de la planta" },
-      { src: "img/002/vista-sumergida.jpg", grande: "img/002/grande/vista-sumergida.jpg", formato: [1, 2], seccion: "Visuales", pie: "Vista sobre y bajo el agua" },
-      { src: "img/002/axo.jpg", grande: "img/002/grande/axo.jpg", formato: [7140, 5188], seccion: "Planimetría", pie: "Axonométrica general" },
-      { src: "img/002/plantas.jpg", grande: "img/002/grande/plantas.jpg", formato: [2, 1], seccion: "Planimetría", pie: "Plantas" },
-      { src: "img/002/corte.jpg", grande: "img/002/grande/corte.jpg", formato: [2, 1], seccion: "Planimetría", pie: "Corte" },
-      { src: "img/002/axo-explotada.jpg", grande: "img/002/grande/axo-explotada.jpg", formato: [4317, 6496], seccion: "Sistema constructivo", pie: "Axonométrica explotada, sistemas despiezados" },
-      { src: "img/002/escantillon.jpg", grande: "img/002/grande/escantillon.jpg", formato: [10264, 6496], seccion: "Sistema constructivo", pie: "Escantillón y lista técnica de materiales" }
-    ]
-  },
-  {
     num: "003", titulo: "Intervención Ciclotrón", lugar: "Campus Juan Gómez Millas, Ñuñoa",
     tipo: "Rehabilitación", curso: "Taller 8, Proyecto de licenciatura", programas: "", equipo: "Proyecto individual",
     texto: "El proyecto renueva una preexistencia del campus Juan Gómez Millas: el edificio que albergó el primer ciclotrón de Chile, cuyo valor está en su aporte a las ciencias. La intervención retoma esa vocación y explora la innovación a través de un sistema de limpieza del agua y captación de carbono basado en la fitorremediación que realizan microalgas como Arthrospira platensis y Chlorella vulgaris.",
@@ -112,6 +64,54 @@ La función del vacío se reconfigura cuando el habitar deja de ser solo humano.
       { src: "img/003/escantillon.jpg", grande: "img/003/grande/escantillon.jpg", formato: [210, 297], seccion: "Sistema constructivo", pie: "Escantillón" },
       { src: "img/003/detalle-union.jpg", grande: "img/003/grande/detalle-union.jpg", formato: [297, 210], seccion: "Sistema constructivo", pie: "Detalle de unión, retícula estereométrica" },
       { src: "img/003/detalle-fundaciones.jpg", grande: "img/003/grande/detalle-fundaciones.jpg", formato: [297, 210], seccion: "Sistema constructivo", pie: "Detalle de fundaciones" }
+    ]
+  },
+  {
+    num: "002", titulo: "Biorrefinería", lugar: "Puerto Williams, Isla Navarino",
+    tipo: "Industria", curso: "Taller 7", programas: "", equipo: "En conjunto con Ernesto Grandón y Livia Raspa",
+    texto: "En Puerto Williams el acceso a la electricidad es escaso por la lejanía con el continente, y el gas llega en galones que se entregan según la necesidad. El proyecto aborda la innovación industrial desde este caso: una plataforma marina que cultiva huiro, alga propia de los bosques submarinos del sur de Chile, para producir biogás. Se plantea como un modelo replicable, capaz de dotar de gas y electricidad a las localidades insulares del extremo sur del país.",
+    mas: `La plataforma se organiza en torno a una torre central que contiene la circulación vertical y sostiene una grúa. Seis módulos triangulares de estereoestructura forman el piso habitable, un hexágono de 60 metros por lado, bajo una cubierta de tres hexágonos de malla espacial.
+
+Alrededor, brazos de marcos hexagonales sostienen las redes donde se fijan y crecen las algas.
+
+Bajo el agua, la estructura se basa en el sistema de flotadores TLP: cilindros estancos dan la flotabilidad y mantienen tensados los tendones, anclados con pilotes al fondo marino.`,
+    imagenes: [
+      { src: "img/002/plataforma-mar.jpg", grande: "img/002/grande/plataforma-mar.jpg", formato: [2, 1], seccion: "Visuales", pie: "Muelle de carga bajo la plataforma" },
+      { src: "img/002/vista-frontal.jpg", grande: "img/002/grande/vista-frontal.jpg", formato: [1, 1], seccion: "Visuales", pie: "Vista frontal desde el mar" },
+      { src: "img/002/patio-de-carga.jpg", grande: "img/002/grande/patio-de-carga.jpg", formato: [1, 1], seccion: "Visuales", pie: "Patio de carga y grúa" },
+      { src: "img/002/exterior-vidriado.jpg", grande: "img/002/grande/exterior-vidriado.jpg", formato: [2, 1], seccion: "Visuales", pie: "Fachada vidriada" },
+      { src: "img/002/interior-industrial.jpg", grande: "img/002/grande/interior-industrial.jpg", formato: [1, 1], seccion: "Visuales", pie: "Interior de la planta" },
+      { src: "img/002/vista-sumergida.jpg", grande: "img/002/grande/vista-sumergida.jpg", formato: [1, 2], seccion: "Visuales", pie: "Vista sobre y bajo el agua" },
+      { src: "img/002/axo.jpg", grande: "img/002/grande/axo.jpg", formato: [7140, 5188], seccion: "Planimetría", pie: "Axonométrica general" },
+      { src: "img/002/plantas.jpg", grande: "img/002/grande/plantas.jpg", formato: [2, 1], seccion: "Planimetría", pie: "Plantas" },
+      { src: "img/002/corte.jpg", grande: "img/002/grande/corte.jpg", formato: [2, 1], seccion: "Planimetría", pie: "Corte" },
+      { src: "img/002/axo-explotada.jpg", grande: "img/002/grande/axo-explotada.jpg", formato: [4317, 6496], seccion: "Sistema constructivo", pie: "Axonométrica explotada, sistemas despiezados" },
+      { src: "img/002/escantillon.jpg", grande: "img/002/grande/escantillon.jpg", formato: [10264, 6496], seccion: "Sistema constructivo", pie: "Escantillón y lista técnica de materiales" }
+    ]
+  },
+  {
+    num: "001", titulo: "Microradicación", lugar: "Ejercicio teórico, Operación Sitio",
+    tipo: "Vivienda", curso: "Taller 6", programas: "", equipo: "En conjunto con Alfonso Zelaya y Ernesto Grandón",
+    texto: "Vivienda social diseñada desde la microradicación: densificar los lotes de la Operación Sitio para que familias que hoy viven hacinadas, y que suelen mantener una relación de parentesco, puedan habitarlos en viviendas propias. Es un ejercicio teórico, sin un emplazamiento específico, que explora posibles tipologías a partir de dos alternativas: un edificio medianero y un edificio esquina.",
+    mas: `En ambos casos, un departamento ocupa la primera planta y dos dúplex se desarrollan en los niveles superiores. Los baños se agrupan en vertical para unificar las zonas húmedas, y el volumen se retranquea para dar acceso a los dúplex desde el segundo piso.
+
+El edificio medianero lleva la cabida al extremo: dos viviendas de 73 m² y una de 90 m², con nueve habitaciones para quince habitantes. El espacio comunitario se fragmenta en superficies acotadas, cada una con un uso propio, para fomentar su cuidado.
+
+El edificio esquina abre un local comercial hacia la calle y traslada al tercer piso la habitación que ese local reemplaza. Suma además un quincho, vegetación y una lavandería con ventilación cruzada en el segundo piso.`,
+    imagenes: [
+      { src: "img/001/render.jpg", grande: "img/001/grande/render.jpg", formato: [100, 49], seccion: "Visuales", pie: "Acceso a los dúplex y patio común" },
+      { src: "img/001/medianero-axo.jpg", grande: "img/001/grande/medianero-axo.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Axonométrica, edificio medianero" },
+      { src: "img/001/medianero-estrategia.jpg", grande: "img/001/grande/medianero-estrategia.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Estrategia de microradicación" },
+      { src: "img/001/medianero-planta-1.jpg", grande: "img/001/grande/medianero-planta-1.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Planta primer nivel, edificio medianero" },
+      { src: "img/001/medianero-planta-2.jpg", grande: "img/001/grande/medianero-planta-2.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Planta segundo nivel, edificio medianero" },
+      { src: "img/001/medianero-planta-3.jpg", grande: "img/001/grande/medianero-planta-3.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Planta tercer nivel, edificio medianero" },
+      { src: "img/001/medianero-corte.jpg", grande: "img/001/grande/medianero-corte.jpg", formato: [297, 210], seccion: "Edificio medianero", pie: "Corte, edificio medianero" },
+      { src: "img/001/esquina-axo.jpg", grande: "img/001/grande/esquina-axo.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Axonométrica, edificio esquina" },
+      { src: "img/001/esquina-estrategia.jpg", grande: "img/001/grande/esquina-estrategia.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Estrategias de diseño, edificio esquina" },
+      { src: "img/001/esquina-planta-1.jpg", grande: "img/001/grande/esquina-planta-1.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Planta primer nivel, edificio esquina" },
+      { src: "img/001/esquina-planta-2.jpg", grande: "img/001/grande/esquina-planta-2.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Planta segundo nivel, edificio esquina" },
+      { src: "img/001/esquina-planta-3.jpg", grande: "img/001/grande/esquina-planta-3.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Planta tercer nivel, edificio esquina" },
+      { src: "img/001/esquina-corte.jpg", grande: "img/001/grande/esquina-corte.jpg", formato: [297, 210], seccion: "Edificio esquina", pie: "Corte, edificio esquina" }
     ]
   }
 ];
