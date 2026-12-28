@@ -19,13 +19,16 @@ const PERFIL = {
   ],
   datos: [
     ["Formación", "Arquitectura, Facultad de Arquitectura y Urbanismo, Universidad de Chile"],
-    ["Experiencia", "Festival Ensambla, Chiloé, por los 50 años del programa Chiloé: Territorio, paisaje y cultura del Archipiélago. Construcción de un quelcún de madera con sistemas constructivos tradicionales chilotes."],
-    ["Publicaciones", "Planos y dibujos para el libro Habitar el desierto, de Lorenzo Berg y Robert Newcombe."],
-    ["Programas", "Rhino, AutoCAD, Revit, Archicad, Twinmotion, Photoshop, Illustrator, InDesign, Affinity"]
+    ["Experiencia", "Festival Ensambla, Chiloé, por los 50 años del programa Chiloé: Territorio, paisaje y cultura del Archipiélago. Diseño y construcción en madera de un quelcún, refugio chilote donde los pescadores se resguardan de la lluvia, con uniones carpinteras tradicionales."],
+    ["", "Workshop de construcción en adobe, Estudio INTU. Diseño y construcción de una vivienda sustentable en adobe con estructura de madera."],
+    ["Publicaciones", "Representación gráfica (croquis y diagramas) para el libro Habitar el desierto, de Lorenzo Berg y Robert Newcombe."],
+    ["Programas", "Rhino, AutoCAD, Revit, Archicad, SketchUp, Twinmotion, Lumion, QGIS, Photoshop, Illustrator, InDesign, Affinity, Excel"],
+    ["Idiomas", "Español (nativo), inglés (avanzado)"]
   ],
-  // Para sumar el CV: guarda cv.pdf junto a index.html y agrega  { texto: "CV (PDF)", url: "cv.pdf" }
+  // Para cambiar el CV, reemplaza el archivo cv.pdf que está junto a index.html
   enlaces: [
-    { texto: "ignacio.aguayo@ug.uchile.cl", url: "mailto:ignacio.aguayo@ug.uchile.cl" }
+    { texto: "ignacio.aguayo@ug.uchile.cl", url: "mailto:ignacio.aguayo@ug.uchile.cl" },
+    { texto: "CV (PDF)", url: "cv.pdf" }
   ]
 };
 
@@ -86,7 +89,7 @@ Bajo el agua, la estructura se basa en el sistema de flotadores TLP: cilindros e
 
 Este sistema impone requisitos al espacio: es la fitorremediación la que conforma la estructura. Se trata de diseñar el vacío y llevar el concepto hacia lo estructural, hacia la liviandad en grandes luces. El edificio se contradice, y ese es el objetivo: superponer retículas estereométricas al hormigón de un edificio pensado para la innovación científica.
 
-La función del vacío se reconfigura cuando el habitar deja de ser solo humano. La propuesta establece un bioceno: un espacio donde distintos organismos vivos coexisten dentro de la cápsula.`,
+La función del vacío se reconfigura cuando el habitar deja de ser solo humano. La propuesta establece un biosceno: un espacio donde distintos organismos vivos coexisten dentro de la cápsula.`,
     imagenes: [
       { src: "img/003/contexto.jpg", grande: "img/003/grande/contexto.jpg", formato: [297, 210], seccion: "Visuales", pie: "Vista del edificio en su contexto" },
       { src: "img/003/fachada-norte.jpg", grande: "img/003/grande/fachada-norte.jpg", formato: [297, 210], seccion: "Visuales", pie: "Fachada norte" },

@@ -44,11 +44,14 @@ Para eliminar un proyecto, borra su bloque completo, desde `{` hasta `},`.
 
 ## Publicar
 
-Con GitHub Pages:
+La página está en https://ignacioaguayo.github.io y se publica desde el repositorio `ignacioaguayo.github.io` de GitHub.
 
-1. Crea un repositorio público y sube el contenido de esta carpeta, con `index.html` en la raíz.
-2. En el repositorio: Settings > Pages > Deploy from a branch > `main` / root.
+Para actualizarla:
 
-Para actualizar, sube de nuevo `contenido.js` y las imágenes nuevas. La página se actualiza sola a los pocos minutos.
+1. Abre https://github.com/ignacioaguayo/ignacioaguayo.github.io/upload/main
+2. Arrastra `contenido.js` y, si hay imágenes nuevas, una carpeta `img` que contenga solo las nuevas, con sus mismas subcarpetas.
+3. Pulsa Commit changes. La página se actualiza sola a los pocos minutos.
+
+Sube como máximo unos 24 MB por vez: con 106 MB juntos GitHub rechazó la carga.
 
 Un sitio publicado es visible para cualquiera: no incluyas datos que prefieras mantener privados.
